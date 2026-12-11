@@ -1,0 +1,127 @@
+
+================================================================================
+TEAM DISCUSSION HANDOFF STUDY: CONVOKIT ANALYSIS REPORT
+Stage 1 - Team Map Building & Knowledge Transfer
+================================================================================
+
+DATASET SUMMARY
+───────────────────────────────────────────────────────────────────────────────
+Total Conversations: 2
+Total Utterances: 158
+Unique Speakers: 4
+Total Duration: 691 seconds (11.5 minutes)
+Total Words: 1,430
+
+CONVERSATION CHARACTERISTICS
+───────────────────────────────────────────────────────────────────────────────
+Average Speakers per Conversation: 2.5
+Average Turns per Conversation: 80
+Average Words per Turn: 9.0
+Average Question Rate: 10.0%
+Average Gap Between Turns: 0.85 seconds
+
+DIALOGUE ACTS & COORDINATION (H2)
+───────────────────────────────────────────────────────────────────────────────
+Total Questions: 16 (10.1% of utterances)
+Total Speech Overlaps: 0 (0.0% of utterances)
+Average Gap Before Speaker: 0.85 seconds
+
+COMMUNICATION STYLE & POLITENESS (Common Ground Building)
+───────────────────────────────────────────────────────────────────────────────
+Average Politeness Score: 1.511
+Hedging Features (uncertainty): 254
+
+LINGUISTIC COMPLEXITY (H1 - Understanding)
+───────────────────────────────────────────────────────────────────────────────
+Average Words per Utterance: 9.0
+Median Words per Utterance: 6.0
+Linguistic Complexity Std Dev: 11.18
+
+PARTICIPATION EQUITY (H2 - Coordination)
+───────────────────────────────────────────────────────────────────────────────
+Speaker Talk Time Distribution:
+  MAP_NEWCOMER: 19.4%
+  MAP_ORIGINAL: 34.4%
+  SIMPLE_NEWCOMER: 18.4%
+  SIMPLE_ORIGINAL: 27.9%
+
+Participation Equity Score (Gini): 0.698
+(1.0 = perfect equity, 0.0 = one speaker dominates)
+
+ATTENTION & TEMPORAL DYNAMICS (H4 - Mechanism)
+───────────────────────────────────────────────────────────────────────────────
+Early Phase Question Rate: 0.0%
+Late Phase Question Rate: 10.2%
+Trend: Increased inquiry over time
+
+GENERATED ARTIFACTS
+───────────────────────────────────────────────────────────────────────────────
+Feature Tables (for mixed-effects modeling):
+  ✓ conversation_features.csv (N=2)
+  ✓ speaker_features.csv (N=4)
+  ✓ utterance_features_model.csv (N=158)
+
+Visualizations:
+  ✓ 01_conversation_dynamics.png
+  ✓ 02_dialogue_acts.png
+  ✓ 03_communication_style.png
+  ✓ 04_linguistic_features.png
+  ✓ 05_temporal_dynamics.png
+  ✓ 06_coordination_indices.png
+  ✓ 07_hypothesis_testing.png
+
+NEXT STEPS FOR STAGES 2-5
+───────────────────────────────────────────────────────────────────────────────
+Stage 2 (Handoff):
+  → Extract eye-tracking metrics by AOI (Areas of Interest)
+  → Analyze interaction logs (panning, zooming, revisits)
+  → Compare dwell time by handoff condition
+
+Stage 3 (Understanding Assessment):
+  → Load quiz scores keyed to scoring key
+  → Calculate newcomer confidence ratings
+  → Compare assumed vs. actual understanding by condition
+
+Stage 4 (Integration):
+  → Code dialogue acts: initiate, acknowledge, repair, clarification
+  → Extract edit-level violations and dependency breaks
+  → Analyze time-to-first-contribution
+
+Stage 5 (Common Ground & Workload):
+  → Load NASA-TLX cognitive load scores
+  → Extract team cohesion questionnaire responses
+  → Correlate with expert product coherence ratings
+
+RECOMMENDED STATISTICAL MODELS
+───────────────────────────────────────────────────────────────────────────────
+H1 Understanding by Condition:
+  → Linear mixed model with team random intercept
+  → Planned contrasts: map vs. memo (format), memo vs. annotations (content)
+  → DV: Quiz score or understanding proxy (linguistic markers)
+
+H2 Coordination (Repairs, Uptake):
+  → Poisson/negative binomial mixed model
+  → Offset: conversation time
+  → DVs: question count, overlap count
+
+H3 Consistency (Edit Violations):
+  → Logistic mixed model (violation yes/no)
+  → Random intercepts: participant and team
+  → DVs: constraint violations, dependency breaks
+
+H4 Attention Mechanism:
+  → GAM (Generalized Additive Model) for decay over time
+  → Predictor: AOI dwell time
+  → Outcome: edit violations
+
+H5 Mediation:
+  → Handoff format → Understanding → Integration
+  → Multilevel mediation model (participants nested in teams)
+
+H6 Moderation:
+  → Does map completeness moderate effect of map condition?
+  → Interaction term: condition × map_completeness
+
+================================================================================
+Analysis Generated: 2026-12-11 09:48:33
+================================================================================
