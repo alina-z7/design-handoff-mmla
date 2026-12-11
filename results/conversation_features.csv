@@ -1,2 +1,0 @@
-conversation_id,num_speakers,num_turns,total_duration_sec,total_words,avg_words_per_turn,question_rate,overlap_count,avg_gap_before_sec,participation_std,repair_rate,overlap_rate,engagement_intensity
-map.srt,1,1,369.674,809,809.0,0.0,0,,,0.0,0.0,0.0
